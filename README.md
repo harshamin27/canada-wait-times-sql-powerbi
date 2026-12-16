@@ -4,7 +4,8 @@ SQL Server and Power BI analysis of CIHI national healthcare wait-time data: T-S
 
 A small end-to-end analytics project: load national healthcare wait-time data into SQL Server, analyze it with T-SQL, and present it in a Power BI dashboard.
 
-![Dashboard](dashboard.png)
+<img width="981" height="547" alt="image" src="https://github.com/user-attachments/assets/a8dde395-61f1-4dc9-9b48-1e5b32cab099" />
+
 
 ## Question
 
